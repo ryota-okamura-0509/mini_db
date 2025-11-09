@@ -1,0 +1,22 @@
+{
+  "user:1:name": "田中太郎",
+  "user:1:email": "tanaka@example.com",
+  "user:2:profile": {
+    "id": 2,
+    "name": "佐藤花子",
+    "age": 30,
+    "hobbies": [
+      "読書",
+      "旅行",
+      "プログラミング"
+    ],
+    "address": {
+      "prefecture": "東京都",
+      "city": "渋谷区"
+    }
+  },
+  "product:1:name": "ノートPC",
+  "product:1:price": 150000,
+  "product:2:name": "マウス",
+  "product:2:price": 3000
+}
